@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styl2.css">
+    <title>Stacja paliwt</title>
+</head>
+<body>
+    
+    <header>
+        <h1>Całodobowa Stacja Paliw</h1>
+    </header>
+    <div id="menu">
+       <a href="stacja.html"><img src="home.png" alt="dom" ></a>
+       <a href="obliczenia.html"><img src="znak.png" alt="znak" ></a>
+        <a href="kwerendy.txt"><p>Pobierz Dokumenty</p> </a>
+    </div>
+<div id="lewy">
+                 <h2>Orientacyjny koszt Paliwa</h2>
+                 Rodzaj Paliwa(1-benzyna, 2-olej napędowy)<br><input id="rodzaj" type="number">
+        	        <br>
+                    Ile litrów<br><input id="litry"type="number">
+        	        
+                    <Br><button type="submit" onclick="oblicz()">OBLICZ</button>
+                    <div id="wynik"></div>
+                    </div>
+    <div id="prawy">
+     <img src="samochod.png" alt="samochód" id="samochod">       
+    </div>
+
+
+    <script>function oblicz() {
+        let rodzaj = document.getElementById('rodzaj').value;
+        let litry = document.getElementById('litry').value;
+        let koszt = 0;
+        if(rodzaj == 1) {
+            koszt = litry * 4;
+        }
+        else if(rodzaj == 2) {
+            koszt = litry * 3.5;
+        }
+        document.getElementById('wynik').innerHTML = "Koszt paliwa: " + koszt + " zł";
+    }</script>
+    
+<footer>
+    <p>Strone Opracowal XYZ</p>
+</footer>
+
+                    </body>
+
+
+</html>
